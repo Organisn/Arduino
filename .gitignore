@@ -5,3 +5,11 @@
 !**/PCB/*.kicad_pcb
 !**/PCB/*.kicad_pro
 !**/PCB/*.kicad_prl
+
+# Ignore everything into ED dirs and their subdirs
+**/ED/**
+# Include /ED/*.kicad_sch/pcb/pro/prl files
+!**/ED/*.kicad_sch
+!**/ED/*.kicad_pcb
+!**/ED/*.kicad_pro
+!**/ED/*.kicad_prl
