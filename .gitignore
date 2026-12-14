@@ -1,6 +1,6 @@
 # Ignore everything into PCB dirs and their subdirs
 **/PCB/**
-# Include /PCB/ .kicad_sch/pcb/pro/prl files
+# Include /PCB/*.kicad_sch/pcb/pro/prl files
 !**/PCB/*.kicad_sch
 !**/PCB/*.kicad_pcb
 !**/PCB/*.kicad_pro
