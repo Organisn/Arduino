@@ -342,11 +342,11 @@
 	(footprint "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
 		(layer "F.Cu")
 		(uuid "18ccb920-eee1-4594-bc44-b61c04b40b17")
-		(at 171 64)
+		(at 168.5 53.2 -90)
 		(descr "Generic Buzzer, D12mm height 9.5mm with RM7.6mm")
 		(tags "buzzer")
 		(property "Reference" "BZ1"
-			(at 3.8 0 0)
+			(at 3.8 0 90)
 			(layer "F.SilkS")
 			(uuid "0277719e-e4fd-4f55-b419-2fb1c3d24559")
 			(effects
@@ -357,7 +357,7 @@
 			)
 		)
 		(property "Value" "Buzzer"
-			(at 3.8 7.4 0)
+			(at 3.8 7.4 90)
 			(layer "F.Fab")
 			(uuid "7c7f965a-bb79-43e4-b94a-656e71285f08")
 			(effects
@@ -368,7 +368,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -381,7 +381,7 @@
 			)
 		)
 		(property "Description" "Buzzer, polarized"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -444,7 +444,7 @@
 			(uuid "7c310696-91d6-4b3c-a496-2f18dae107b4")
 		)
 		(fp_text user "+"
-			(at -0.01 -2.54 0)
+			(at -0.01 -2.54 90)
 			(layer "F.SilkS")
 			(uuid "9ddaa130-29ec-4115-96f1-93618730b226")
 			(effects
@@ -455,7 +455,7 @@
 			)
 		)
 		(fp_text user "+"
-			(at -0.01 -2.54 0)
+			(at -0.01 -2.54 90)
 			(layer "F.Fab")
 			(uuid "0af4c415-a002-46a7-a940-8b041c3ba82d")
 			(effects
@@ -466,7 +466,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 3.8 -4 0)
+			(at 3.8 -4 90)
 			(layer "F.Fab")
 			(uuid "11186ee1-fce1-415b-adc2-9bdee5cedc26")
 			(effects
@@ -477,7 +477,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 270)
 			(size 2 2)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -488,7 +488,7 @@
 			(uuid "9adb89ac-c54a-46b3-a942-680b09ac593c")
 		)
 		(pad "2" thru_hole circle
-			(at 7.6 0)
+			(at 7.6 0 270)
 			(size 2 2)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -22039,13 +22039,13 @@
 	(footprint "Capacitor_THT:CP_Radial_D4.0mm_P1.50mm"
 		(layer "B.Cu")
 		(uuid "f331f840-2688-449a-aedd-599a70c9ea93")
-		(at 124 98.5 -90)
+		(at 129 121 -90)
 		(descr "CP, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C1"
 			(at 0.75 3.25 90)
 			(layer "B.SilkS")
-			(uuid "c5788efc-4660-426c-8bdd-1462997e433f")
+			(uuid "d971b61a-543f-40ca-8a5d-d4c3d372103b")
 			(effects
 				(font
 					(size 1 1)
@@ -22057,7 +22057,7 @@
 		(property "Value" "C"
 			(at 0.75 -3.25 90)
 			(layer "B.Fab")
-			(uuid "c49d7511-00ee-4f34-9902-e8fdbee4ef93")
+			(uuid "385cd10e-5ee2-4cf6-8a99-8cf223e548ad")
 			(effects
 				(font
 					(size 1 1)
@@ -22070,7 +22070,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "dd41ae66-b324-4b50-951e-0d8cf056a660")
+			(uuid "e76beaef-86b7-4cea-aa4b-a84389cad305")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22083,7 +22083,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e987ac1e-7d8c-49b1-9a2d-fcb65cc511a3")
+			(uuid "1a23ac26-bf26-4fa7-b820-182f2fcba3cd")
 			(effects
 				(font
 					(size 1.27 1.27)
