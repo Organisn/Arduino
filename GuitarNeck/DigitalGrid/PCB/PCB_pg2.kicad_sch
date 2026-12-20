@@ -1951,7 +1951,7 @@
 			)
 		)
 	)
-	(global_label "U1_D5"
+	(global_label "U1_D4"
 		(shape input)
 		(at 252.73 68.58 0)
 		(fields_autoplaced yes)
@@ -2047,7 +2047,7 @@
 			)
 		)
 	)
-	(global_label "U1_D6"
+	(global_label "U1_D3"
 		(shape input)
 		(at 252.73 100.33 0)
 		(fields_autoplaced yes)
@@ -2239,7 +2239,7 @@
 			)
 		)
 	)
-	(global_label "U1_D4"
+	(global_label "U1_D5"
 		(shape input)
 		(at 251.46 38.1 0)
 		(fields_autoplaced yes)
@@ -2311,7 +2311,7 @@
 			)
 		)
 	)
-	(global_label "U1_D7"
+	(global_label "U1_D2"
 		(shape input)
 		(at 252.73 132.08 0)
 		(fields_autoplaced yes)
@@ -2949,7 +2949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 80.01 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -3749,7 +3749,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 80.01 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4345,7 +4345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 232.41 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4431,7 +4431,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 232.41 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4721,7 +4721,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4807,7 +4807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 231.14 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5685,7 +5685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 80.01 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5873,7 +5873,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 177.8 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5959,7 +5959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 232.41 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6045,7 +6045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 119.38 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6233,7 +6233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 177.8 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6523,7 +6523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6609,7 +6609,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 177.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6899,7 +6899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 177.8 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6985,7 +6985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 80.01 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7071,7 +7071,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4UniquePins2Rouded2Squared"
 			(at 119.38 120.65 0)
 			(hide yes)
 			(show_name no)

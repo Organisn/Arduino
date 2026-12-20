@@ -58,7 +58,7 @@ void setup() {
   Serial.begin(9600);
   Serial.println("Starting player..");
   // Buttons grid
-  // Strings (from higher to lower)
+  // Strings (from lower to higher)
   // (Leave pin 0 and 1 reserved for UART functions (such as program download)
   // (they don't even properly work for standard digital reading)..)
   pinMode(2, INPUT);
@@ -85,7 +85,7 @@ void loop() {
   // Check each button pin status variation to say which buttons
   // are actually pressed at each moment...
   // E string
-  EReading = digitalRead(7);
+  EReading = digitalRead(2);
   // No need to wait debounce lapse to start making noise
   // (we aren't affecting dangerous actuators pushing these buttons..)
   if (EReading == HIGH) 
@@ -97,7 +97,7 @@ void loop() {
   	EButtonState = EReading;
   lastEButtonState = EReading;
   // A string
-  AReading = digitalRead(6);
+  AReading = digitalRead(3);
   if (AReading == HIGH) 
     AButtonState = HIGH;
   if (AReading != lastAButtonState) 
@@ -106,7 +106,7 @@ void loop() {
   	AButtonState = AReading;
   lastAButtonState = AReading;
   // D string
-  DReading = digitalRead(5);
+  DReading = digitalRead(4);
   if (DReading == HIGH) 
     DButtonState = HIGH;
   if (DReading != lastDButtonState) 
@@ -115,7 +115,7 @@ void loop() {
   	DButtonState = DReading;
   lastDButtonState = DReading;
   // G string
-  GReading = digitalRead(4);
+  GReading = digitalRead(5);
   if (GReading == HIGH) 
     GButtonState = HIGH;
   if (GReading != lastGButtonState) 
@@ -124,7 +124,7 @@ void loop() {
   	GButtonState = GReading;
   lastGButtonState = GReading;
   // B string
-  BReading = digitalRead(3);
+  BReading = digitalRead(6);
   if (BReading == HIGH) 
     BButtonState = HIGH;
   if (BReading != lastBButtonState) 
@@ -133,7 +133,7 @@ void loop() {
   	BButtonState = BReading;
   lastBButtonState = BReading;
   // e string
-  eReading = digitalRead(2);
+  eReading = digitalRead(7);
   if (eReading == HIGH) 
     eButtonState = HIGH;
   if (eReading != lasteButtonState) 
