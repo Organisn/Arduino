@@ -572,6 +572,18 @@
 		(uuid "0036d791-1bb2-4765-808d-784eca2771bf")
 	)
 	(junction
+		(at 240.03 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02562e04-bc4f-4e2e-a3be-b4390a8c311c")
+	)
+	(junction
+		(at 130.81 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d4fff40-a5e8-4696-a840-4ccf7ec45766")
+	)
+	(junction
 		(at 165.1 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -590,22 +602,16 @@
 		(uuid "29972ea6-cff2-4a07-a998-50c53eaa0fb9")
 	)
 	(junction
-		(at 240.03 31.75)
+		(at 88.9 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "37cd4e55-d974-47a0-975a-16b6732e14a9")
+		(uuid "2a98e071-8393-4db3-aa5e-693eeeacb007")
 	)
 	(junction
-		(at 88.9 62.23)
+		(at 130.81 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "38a6935b-5835-47d6-8f04-0490d3e03415")
-	)
-	(junction
-		(at 127 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "39bdcb06-c043-45fc-8417-598321f90502")
+		(uuid "3036b010-b241-4071-adbe-f79f76338c3e")
 	)
 	(junction
 		(at 130.81 20.32)
@@ -638,16 +644,22 @@
 		(uuid "73581140-1f00-4dec-aefd-cbc727d3935b")
 	)
 	(junction
-		(at 130.81 93.98)
+		(at 88.9 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7d34f3d0-e604-4d3b-bcca-c3883ce79988")
+		(uuid "7798efa6-ac8c-47c2-acd4-bb59edd06e33")
 	)
 	(junction
-		(at 240.03 93.98)
+		(at 240.03 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "86ebcb9a-70d5-4281-bc39-f74116023111")
+		(uuid "7ad6ff29-4e67-446a-b594-3d6e27652005")
+	)
+	(junction
+		(at 186.69 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82296f62-5298-457c-9aa6-10d7d4fa1399")
 	)
 	(junction
 		(at 106.68 132.08)
@@ -660,6 +672,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "926a6186-daf7-4d64-baab-4d2fafc21089")
+	)
+	(junction
+		(at 240.03 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95cc20be-0d78-4361-bdc0-9d67b7216b8b")
 	)
 	(junction
 		(at 218.44 38.1)
@@ -680,22 +698,16 @@
 		(uuid "9fefb114-de44-44f8-887d-4f543d6e1479")
 	)
 	(junction
-		(at 182.88 20.32)
+		(at 88.9 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a1e92438-c03c-4fc4-842c-3be45e1b7346")
+		(uuid "a2b4cf59-2383-444c-8b48-4fbf8f34d3cb")
 	)
 	(junction
-		(at 88.9 93.98)
+		(at 186.69 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a4cb6ce7-eb63-43e2-b103-22959a3f1ff1")
-	)
-	(junction
-		(at 130.81 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac372af5-401d-46ff-8ba3-aae35ed0a34d")
+		(uuid "a67969d4-ed19-49a0-ba56-fb81ddffed9a")
 	)
 	(junction
 		(at 240.03 20.32)
@@ -704,28 +716,16 @@
 		(uuid "b8a0ec97-e783-419d-b3eb-d4a462947994")
 	)
 	(junction
-		(at 186.69 62.23)
+		(at 130.81 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c0d7365c-f0bf-4266-8bf2-2a7a41b28e3d")
+		(uuid "bbeab01f-85b0-433b-adef-f8c01ffe1a5a")
 	)
 	(junction
-		(at 88.9 20.32)
+		(at 186.69 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c79fb0a3-9414-4680-b982-79715d621e84")
-	)
-	(junction
-		(at 240.03 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d00cb1db-e7a8-4df8-a1ce-640bbf078e22")
-	)
-	(junction
-		(at 186.69 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ecf2ec47-9462-40d3-8ff0-bdc3f1f4ff6a")
+		(uuid "c91dbcc6-a4c7-4c53-b0ce-3c17321e4d4e")
 	)
 	(junction
 		(at 165.1 68.58)
@@ -742,6 +742,16 @@
 			(type default)
 		)
 		(uuid "00df5cf8-d147-47e2-be5a-5b6a2631630b")
+	)
+	(wire
+		(pts
+			(xy 127 34.29) (xy 130.81 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "022c4933-f950-4937-bcd2-daeac0f5f6f7")
 	)
 	(wire
 		(pts
@@ -762,16 +772,6 @@
 			(type default)
 		)
 		(uuid "02d45297-8c3c-491c-87ef-521094a07ebb")
-	)
-	(wire
-		(pts
-			(xy 130.81 62.23) (xy 130.81 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05c74ad5-66a4-4b8c-9bb1-008f820acad8")
 	)
 	(wire
 		(pts
@@ -825,13 +825,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 62.23) (xy 186.69 93.98)
+			(xy 236.22 34.29) (xy 240.03 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0da1c259-2631-433e-809b-0c66a9f954d8")
+		(uuid "0d1cddce-1194-4c9f-819e-cb7b5682f456")
 	)
 	(wire
 		(pts
@@ -842,6 +842,16 @@
 			(type default)
 		)
 		(uuid "0f39c5ed-5a5a-47f4-b181-a23830a7969a")
+	)
+	(wire
+		(pts
+			(xy 182.88 34.29) (xy 186.69 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10174658-cf7f-440f-8fc3-7a10eb0e3058")
 	)
 	(wire
 		(pts
@@ -895,6 +905,26 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 64.77) (xy 130.81 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21102163-98ba-420e-81ed-32553fc63528")
+	)
+	(wire
+		(pts
+			(xy 85.09 34.29) (xy 88.9 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "223c00ad-3e13-4ae8-8949-82a3544ad205")
+	)
+	(wire
+		(pts
 			(xy 67.31 100.33) (xy 106.68 100.33)
 		)
 		(stroke
@@ -905,16 +935,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 31.75) (xy 85.09 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22d45e7d-1bc2-4fd5-bede-8822d14d6873")
-	)
-	(wire
-		(pts
 			(xy 62.23 78.74) (xy 252.73 78.74)
 		)
 		(stroke
@@ -922,6 +942,16 @@
 			(type default)
 		)
 		(uuid "24fc3dcc-83cd-44c2-9974-8c103a064164")
+	)
+	(wire
+		(pts
+			(xy 124.46 96.52) (xy 130.81 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2521b8d7-51cd-4104-8ab8-97d6f632f458")
 	)
 	(wire
 		(pts
@@ -975,7 +1005,27 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 93.98) (xy 88.9 62.23)
+			(xy 130.81 34.29) (xy 130.81 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d3cb01c-9133-4e04-bd47-0ad621d50aca")
+	)
+	(wire
+		(pts
+			(xy 124.46 128.27) (xy 130.81 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3286548a-a3cc-4bec-af64-60e3b24b2dec")
+	)
+	(wire
+		(pts
+			(xy 88.9 34.29) (xy 88.9 64.77)
 		)
 		(stroke
 			(width 0)
@@ -992,6 +1042,16 @@
 			(type default)
 		)
 		(uuid "32a69987-b330-4493-abe9-c2f0dac38750")
+	)
+	(wire
+		(pts
+			(xy 88.9 34.29) (xy 88.9 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334d77f9-e9b3-43a6-b384-ae9a9aec3d36")
 	)
 	(wire
 		(pts
@@ -1015,16 +1075,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 62.23) (xy 88.9 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39062503-e694-4bd8-ae87-f9b0c716564a")
-	)
-	(wire
-		(pts
 			(xy 67.31 31.75) (xy 74.93 31.75)
 		)
 		(stroke
@@ -1035,6 +1085,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 64.77) (xy 240.03 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ca8ea12-5e1c-4661-9e2e-7c90339c9d15")
+	)
+	(wire
+		(pts
 			(xy 222.25 62.23) (xy 227.33 62.23)
 		)
 		(stroke
@@ -1042,16 +1102,6 @@
 			(type default)
 		)
 		(uuid "3f548081-c6d4-4088-8725-e3063f7d4f86")
-	)
-	(wire
-		(pts
-			(xy 182.88 20.32) (xy 182.88 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "416f28f7-b8a7-44dc-9926-c9aef51678ed")
 	)
 	(wire
 		(pts
@@ -1085,16 +1135,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 93.98) (xy 186.69 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "475f3c33-ab57-4376-ae4b-c67122aa3f95")
-	)
-	(wire
-		(pts
 			(xy 160.02 93.98) (xy 160.02 105.41)
 		)
 		(stroke
@@ -1115,17 +1155,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 62.23) (xy 88.9 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c65319e-be9f-4cf6-85bc-d7dc13bb0c67")
-	)
-	(wire
-		(pts
-			(xy 130.81 20.32) (xy 130.81 62.23)
+			(xy 130.81 20.32) (xy 130.81 34.29)
 		)
 		(stroke
 			(width 0)
@@ -1152,16 +1182,6 @@
 			(type default)
 		)
 		(uuid "4f6a5740-d620-4961-bb40-01f33e1cfa61")
-	)
-	(wire
-		(pts
-			(xy 85.09 20.32) (xy 88.9 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fbc6e63-b1fc-4a24-bd9c-7199035dc973")
 	)
 	(wire
 		(pts
@@ -1195,6 +1215,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 96.52) (xy 186.69 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56400c24-c162-4878-881e-5dc71a15fc83")
+	)
+	(wire
+		(pts
 			(xy 158.75 43.18) (xy 251.46 43.18)
 		)
 		(stroke
@@ -1225,7 +1255,17 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 20.32) (xy 127 20.32)
+			(xy 130.81 96.52) (xy 130.81 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dd1d906-6cac-4c21-a192-11eff4c5b951")
+	)
+	(wire
+		(pts
+			(xy 88.9 20.32) (xy 130.81 20.32)
 		)
 		(stroke
 			(width 0)
@@ -1245,16 +1285,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 93.98) (xy 130.81 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "675d1ed5-f534-4638-bf17-05ab407535eb")
-	)
-	(wire
-		(pts
 			(xy 165.1 68.58) (xy 219.71 68.58)
 		)
 		(stroke
@@ -1265,17 +1295,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 93.98) (xy 240.03 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "693b648b-c034-41e5-bb4f-064f161925b8")
-	)
-	(wire
-		(pts
-			(xy 130.81 93.98) (xy 130.81 125.73)
+			(xy 130.81 64.77) (xy 130.81 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1315,13 +1335,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 93.98) (xy 88.9 125.73)
+			(xy 182.88 64.77) (xy 186.69 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "78494cc2-3dd8-4b77-8a0f-fa527d740218")
+		(uuid "78b84ed4-803a-4dea-b0b3-fe28d6d2ac7b")
 	)
 	(wire
 		(pts
@@ -1355,33 +1375,13 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 125.73) (xy 130.81 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ef7b670-60bf-4744-948a-f3934a190235")
-	)
-	(wire
-		(pts
-			(xy 240.03 31.75) (xy 240.03 62.23)
+			(xy 240.03 20.32) (xy 240.03 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "80e3efad-e989-4c64-9e68-7919f4e55b99")
-	)
-	(wire
-		(pts
-			(xy 124.46 62.23) (xy 130.81 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80fb85ee-7ebb-4780-9a78-8a244ad835cc")
 	)
 	(wire
 		(pts
@@ -1395,16 +1395,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 62.23) (xy 186.69 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "823260b9-6e6d-41c4-af51-fbf6301c1aa0")
-	)
-	(wire
-		(pts
 			(xy 101.6 31.75) (xy 101.6 45.72)
 		)
 		(stroke
@@ -1415,6 +1405,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 96.52) (xy 240.03 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "879429f7-aa51-4d52-a0f0-056fd0763c27")
+	)
+	(wire
+		(pts
 			(xy 160.02 125.73) (xy 160.02 137.16)
 		)
 		(stroke
@@ -1422,26 +1422,6 @@
 			(type default)
 		)
 		(uuid "8b692447-bc06-4a10-81f4-b9b942c53ceb")
-	)
-	(wire
-		(pts
-			(xy 182.88 125.73) (xy 186.69 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8beeac08-70f5-4deb-a307-3b2355021e32")
-	)
-	(wire
-		(pts
-			(xy 240.03 62.23) (xy 240.03 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cf7576c-abac-4a71-bb0e-3b9643d0248d")
 	)
 	(wire
 		(pts
@@ -1485,16 +1465,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 93.98) (xy 88.9 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93e5f9b9-2a25-47c8-8a5b-6a7c0b52a373")
-	)
-	(wire
-		(pts
 			(xy 67.31 96.52) (xy 67.31 100.33)
 		)
 		(stroke
@@ -1502,26 +1472,6 @@
 			(type default)
 		)
 		(uuid "9433528d-fc36-4661-aa7a-53c8694740b7")
-	)
-	(wire
-		(pts
-			(xy 88.9 20.32) (xy 127 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96a93101-2d85-47fd-a02a-692f425b8d8a")
-	)
-	(wire
-		(pts
-			(xy 237.49 125.73) (xy 240.03 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97c02435-4572-4141-a114-4dbe1f975de5")
 	)
 	(wire
 		(pts
@@ -1542,6 +1492,16 @@
 			(type default)
 		)
 		(uuid "9d6397de-8e0e-453f-ab4e-121a95dcca00")
+	)
+	(wire
+		(pts
+			(xy 240.03 96.52) (xy 240.03 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f5150bc-1789-4f06-86bf-8555f68b28e2")
 	)
 	(wire
 		(pts
@@ -1575,13 +1535,13 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 31.75) (xy 240.03 31.75)
+			(xy 182.88 96.52) (xy 186.69 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a92d2b27-a630-4ff5-b61b-f3b9e3471dce")
+		(uuid "ac641844-c9fd-4911-819e-58a82583a748")
 	)
 	(wire
 		(pts
@@ -1595,13 +1555,13 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 20.32) (xy 240.03 31.75)
+			(xy 85.09 64.77) (xy 88.9 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b0751833-3dfa-4719-a621-f8ac4674cd72")
+		(uuid "b18b1d91-5425-4dce-9794-31ca9cbc5b4b")
 	)
 	(wire
 		(pts
@@ -1615,6 +1575,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 96.52) (xy 88.9 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b417eae0-bbc4-4f67-89d9-12f7a0a9e03f")
+	)
+	(wire
+		(pts
 			(xy 69.85 125.73) (xy 74.93 125.73)
 		)
 		(stroke
@@ -1625,13 +1595,23 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 20.32) (xy 182.88 20.32)
+			(xy 173.99 20.32) (xy 186.69 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ba5628c1-d522-4f62-b832-4fcdc30dd70d")
+	)
+	(wire
+		(pts
+			(xy 85.09 96.52) (xy 88.9 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc3f34cb-245f-4fbf-b327-3aa3f75b3029")
 	)
 	(wire
 		(pts
@@ -1662,16 +1642,6 @@
 			(type default)
 		)
 		(uuid "c2ca3ce5-99a9-48b3-abc0-f0138d960ad2")
-	)
-	(wire
-		(pts
-			(xy 85.09 125.73) (xy 88.9 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3f2b935-bc4e-437d-ab56-65bd75a8d926")
 	)
 	(wire
 		(pts
@@ -1725,6 +1695,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 128.27) (xy 88.9 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d32eb9d4-2978-4bd2-a968-e800316a89d9")
+	)
+	(wire
+		(pts
 			(xy 67.31 34.29) (xy 67.31 38.1)
 		)
 		(stroke
@@ -1765,16 +1745,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 20.32) (xy 173.99 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbb825fc-a539-4a9d-94e7-369879e9b36c")
-	)
-	(wire
-		(pts
 			(xy 218.44 34.29) (xy 218.44 38.1)
 		)
 		(stroke
@@ -1782,6 +1752,36 @@
 			(type default)
 		)
 		(uuid "dbccb831-e1cb-4327-a5e3-b5a57471387d")
+	)
+	(wire
+		(pts
+			(xy 240.03 34.29) (xy 240.03 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc3bc10e-1ba4-4ffa-9477-35be27c9951d")
+	)
+	(wire
+		(pts
+			(xy 182.88 128.27) (xy 186.69 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcf3f02a-acdf-417f-94bc-b840341078c8")
+	)
+	(wire
+		(pts
+			(xy 237.49 128.27) (xy 240.03 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df0b104f-a1dd-472d-b870-f9c192b517b9")
 	)
 	(wire
 		(pts
@@ -1795,16 +1795,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 20.32) (xy 127 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5943c0d-5ff7-4155-b47e-0da3a34a46c5")
-	)
-	(wire
-		(pts
 			(xy 214.63 93.98) (xy 214.63 102.87)
 		)
 		(stroke
@@ -1815,23 +1805,13 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 93.98) (xy 240.03 125.73)
+			(xy 186.69 34.29) (xy 186.69 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed5ad07d-9b0a-4ab4-a0da-405964d55257")
-	)
-	(wire
-		(pts
-			(xy 237.49 62.23) (xy 240.03 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efe94950-f31c-4696-8b82-d353bee935db")
+		(uuid "edd75dd1-026a-4eec-b47c-96a5718d8a39")
 	)
 	(wire
 		(pts
@@ -1845,7 +1825,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 93.98) (xy 186.69 125.73)
+			(xy 186.69 64.77) (xy 186.69 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1865,6 +1845,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 64.77) (xy 240.03 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f640d32d-23a7-4f14-8944-996b5e5673be")
+	)
+	(wire
+		(pts
 			(xy 109.22 34.29) (xy 109.22 38.1)
 		)
 		(stroke
@@ -1872,6 +1862,16 @@
 			(type default)
 		)
 		(uuid "f7afb6ca-36d8-4f04-89ee-8d8901138eb5")
+	)
+	(wire
+		(pts
+			(xy 88.9 64.77) (xy 88.9 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f89cab27-dcd5-445b-9ad1-18c5c7b1c37a")
 	)
 	(wire
 		(pts
@@ -1885,7 +1885,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 20.32) (xy 186.69 62.23)
+			(xy 186.69 20.32) (xy 186.69 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2419,7 +2419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08470f41-4b5c-4325-b4f5-ef15174eaa45")
-		(property "Reference" "D56"
+		(property "Reference" "D40"
 			(at 71.12 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2439,7 +2439,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 71.12 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2503,7 +2503,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D56")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -2521,7 +2521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e41a994-a1d5-4b0e-8a51-43eef66998d4")
-		(property "Reference" "D20"
+		(property "Reference" "D37"
 			(at 105.41 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2541,7 +2541,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 105.41 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2605,7 +2605,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D20")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -2623,7 +2623,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1408e66c-958f-47f7-825d-9f56095d0414")
-		(property "Reference" "D28"
+		(property "Reference" "D44"
 			(at 168.91 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,7 +2643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 168.91 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2707,7 +2707,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D28")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -2725,7 +2725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b4524ed-64e5-43e6-bff8-8a2e600ace24")
-		(property "Reference" "D58"
+		(property "Reference" "D48"
 			(at 71.12 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2745,7 +2745,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 71.12 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2809,7 +2809,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D58")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -2827,7 +2827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "212209e1-18f8-4222-be90-45434a7451fd")
-		(property "Reference" "D19"
+		(property "Reference" "D30"
 			(at 110.49 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2847,7 +2847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 110.49 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2911,7 +2911,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D19")
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -2929,7 +2929,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21a0c08c-6171-434e-9d63-20b082f1aaa5")
-		(property "Reference" "SW26"
+		(property "Reference" "SW12"
 			(at 80.01 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2949,7 +2949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 80.01 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -2997,7 +2997,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW26")
+					(reference "SW12")
 					(unit 1)
 				)
 			)
@@ -3015,7 +3015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2405a7d6-3a5e-4dec-b694-317d836489fb")
-		(property "Reference" "D24"
+		(property "Reference" "D34"
 			(at 223.52 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3035,7 +3035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 223.52 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3099,7 +3099,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D24")
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -3117,7 +3117,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e5a07b8-8d45-4c5e-8995-f0b399ddab06")
-		(property "Reference" "D55"
+		(property "Reference" "D39"
 			(at 66.04 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3137,7 +3137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 66.04 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3201,7 +3201,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D55")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -3219,7 +3219,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39141988-fd4c-4c27-a535-04b497cc0b07")
-		(property "Reference" "D25"
+		(property "Reference" "D45"
 			(at 105.41 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3239,7 +3239,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 105.41 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3303,7 +3303,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D25")
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -3321,7 +3321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cf04249-9ecc-4f15-b4c7-3983537ccc76")
-		(property "Reference" "D54"
+		(property "Reference" "D32"
 			(at 71.12 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +3341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 71.12 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3405,7 +3405,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D54")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -3423,7 +3423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e077985-0364-4cd4-8a84-9325496899bf")
-		(property "Reference" "D27"
+		(property "Reference" "D43"
 			(at 163.83 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3443,7 +3443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 163.83 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3507,7 +3507,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D27")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -3525,7 +3525,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4035f946-e750-4883-b7a6-7f5ba1c7af30")
-		(property "Reference" "D17"
+		(property "Reference" "D35"
 			(at 163.83 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3545,7 +3545,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 163.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3609,7 +3609,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D17")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -3627,7 +3627,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4045a7a4-5dda-4134-8ba5-cc70ab4bc127")
-		(property "Reference" "D12"
+		(property "Reference" "D21"
 			(at 105.41 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3647,7 +3647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 105.41 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3711,7 +3711,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D12")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -3729,7 +3729,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43a1f1ff-fb3a-497b-8016-b9c295645761")
-		(property "Reference" "SW29"
+		(property "Reference" "SW16"
 			(at 80.01 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3749,7 +3749,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 80.01 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3797,7 +3797,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW29")
+					(reference "SW16")
 					(unit 1)
 				)
 			)
@@ -3815,7 +3815,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48b78e61-0343-49c7-a678-2027e2c8f608")
-		(property "Reference" "D30"
+		(property "Reference" "D42"
 			(at 223.52 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3835,7 +3835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 223.52 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3899,7 +3899,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D30")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -3917,7 +3917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "565ea4d7-d1e9-442f-bdca-4c0624dd5f23")
-		(property "Reference" "D29"
+		(property "Reference" "D41"
 			(at 218.44 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3937,7 +3937,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 218.44 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4001,7 +4001,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D29")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -4019,7 +4019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a3b4f75-9178-4469-bc07-aca72d204cd8")
-		(property "Reference" "D13"
+		(property "Reference" "D25"
 			(at 218.44 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4039,7 +4039,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 218.44 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4103,7 +4103,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D13")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -4121,7 +4121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62fadd2e-47ff-4bfe-8eba-73e7884ae1c3")
-		(property "Reference" "D26"
+		(property "Reference" "D46"
 			(at 110.49 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4141,7 +4141,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 110.49 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4205,7 +4205,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D26")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -4223,7 +4223,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "639a6f89-e7fd-4a4a-b06e-dc2fe916c3a8")
-		(property "Reference" "D11"
+		(property "Reference" "D22"
 			(at 113.03 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4243,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 113.03 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4307,7 +4307,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D11")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -4325,7 +4325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65159d38-b2b9-4fa6-bf49-60f8177c0006")
-		(property "Reference" "SW14"
+		(property "Reference" "SW21"
 			(at 232.41 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4345,7 +4345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 232.41 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4393,7 +4393,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW14")
+					(reference "SW21")
 					(unit 1)
 				)
 			)
@@ -4411,7 +4411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b5ac5f8-0b57-4b8b-99c8-8147823f404c")
-		(property "Reference" "SW12"
+		(property "Reference" "SW13"
 			(at 232.41 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,7 +4431,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 232.41 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4479,7 +4479,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW12")
+					(reference "SW13")
 					(unit 1)
 				)
 			)
@@ -4497,7 +4497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e35c4e0-7503-4b06-b350-bb826ae4a14f")
-		(property "Reference" "D16"
+		(property "Reference" "D28"
 			(at 168.91 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4517,7 +4517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 168.91 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4581,7 +4581,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D16")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -4599,7 +4599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7057d520-990a-46cf-a8e5-7e01447f38f7")
-		(property "Reference" "D18"
+		(property "Reference" "D29"
 			(at 105.41 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4619,7 +4619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 105.41 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4683,7 +4683,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D18")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -4701,7 +4701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "755aaf62-ea30-4b20-8bc8-a0832d54c5f3")
-		(property "Reference" "SW5"
+		(property "Reference" "SW11"
 			(at 121.92 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,7 +4721,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4769,7 +4769,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW5")
+					(reference "SW11")
 					(unit 1)
 				)
 			)
@@ -4787,7 +4787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "799feace-863a-4331-8fab-4beb4c9dff9b")
-		(property "Reference" "SW8"
+		(property "Reference" "SW9"
 			(at 231.14 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4807,7 +4807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 231.14 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4855,7 +4855,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW8")
+					(reference "SW9")
 					(unit 1)
 				)
 			)
@@ -4873,7 +4873,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86206a53-d918-417d-86da-30ad814f1811")
-		(property "Reference" "D23"
+		(property "Reference" "D33"
 			(at 218.44 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4893,7 +4893,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 218.44 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4957,7 +4957,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D23")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -4975,7 +4975,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3b05342-fa95-47d6-94ea-90bcc590f05b")
-		(property "Reference" "D7"
+		(property "Reference" "D17"
 			(at 217.17 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4995,7 +4995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 217.17 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5059,7 +5059,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D7")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -5077,7 +5077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6e311dc-db95-4161-9006-b429234f87cb")
-		(property "Reference" "D8"
+		(property "Reference" "D18"
 			(at 222.25 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,7 +5097,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 222.25 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5161,7 +5161,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D8")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -5179,7 +5179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa37c89f-c3d9-4dd4-add4-8f29d08c1a00")
-		(property "Reference" "D52"
+		(property "Reference" "D24"
 			(at 71.12 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5199,7 +5199,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 71.12 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5263,7 +5263,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D52")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -5281,7 +5281,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad770e49-e84d-4b5c-8e5e-efb58c02882f")
-		(property "Reference" "D51"
+		(property "Reference" "D23"
 			(at 63.5 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5301,7 +5301,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 63.5 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5365,7 +5365,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D51")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -5383,7 +5383,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3a593c8-33d7-4ae1-a852-bb79c7b2fe63")
-		(property "Reference" "D21"
+		(property "Reference" "D38"
 			(at 110.49 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5403,7 +5403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 110.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5467,7 +5467,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D21")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -5563,7 +5563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6e14cca-678c-4d88-ac2d-b3e807891477")
-		(property "Reference" "D57"
+		(property "Reference" "D47"
 			(at 66.04 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5583,7 +5583,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 66.04 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D57")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -5665,7 +5665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b86438b5-b502-42cb-b288-6a4a0d439621")
-		(property "Reference" "SW33"
+		(property "Reference" "SW24"
 			(at 80.01 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5685,7 +5685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 80.01 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5733,7 +5733,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW33")
+					(reference "SW24")
 					(unit 1)
 				)
 			)
@@ -5751,7 +5751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf572cdc-fa9d-4cd7-b705-e58dbd7df85d")
-		(property "Reference" "D10"
+		(property "Reference" "D20"
 			(at 168.91 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5771,7 +5771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 168.91 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5835,7 +5835,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D10")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -5853,7 +5853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c02d9d75-4ecf-423a-a474-2cc54d5ed27b")
-		(property "Reference" "SW32"
+		(property "Reference" "SW18"
 			(at 177.8 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +5873,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 177.8 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5921,7 +5921,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW32")
+					(reference "SW18")
 					(unit 1)
 				)
 			)
@@ -5939,7 +5939,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c23f50e5-345e-4695-80b9-f656eab521f4")
-		(property "Reference" "SW13"
+		(property "Reference" "SW17"
 			(at 232.41 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5959,7 +5959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 232.41 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6007,7 +6007,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW13")
+					(reference "SW17")
 					(unit 1)
 				)
 			)
@@ -6025,7 +6025,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4509742-81bc-4be8-9f8a-9f44594002fb")
-		(property "Reference" "SW31"
+		(property "Reference" "SW19"
 			(at 119.38 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6045,7 +6045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 119.38 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6093,7 +6093,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW31")
+					(reference "SW19")
 					(unit 1)
 				)
 			)
@@ -6111,7 +6111,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9c7ba6c-2e07-4292-aa5b-1359cd65c883")
-		(property "Reference" "D9"
+		(property "Reference" "D19"
 			(at 162.56 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6131,7 +6131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 162.56 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6195,7 +6195,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D9")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -6213,7 +6213,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc16337b-2218-4680-beeb-d9c928459d23")
-		(property "Reference" "SW27"
+		(property "Reference" "SW14"
 			(at 177.8 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +6233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 177.8 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6281,7 +6281,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW27")
+					(reference "SW14")
 					(unit 1)
 				)
 			)
@@ -6299,7 +6299,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1abc21f-49e8-417f-9b61-f74cd9e92bfe")
-		(property "Reference" "D15"
+		(property "Reference" "D27"
 			(at 163.83 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6319,7 +6319,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 163.83 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6383,7 +6383,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D15")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -6401,7 +6401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d628c503-a4c5-4591-bc38-74d025415329")
-		(property "Reference" "D22"
+		(property "Reference" "D36"
 			(at 168.91 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6421,7 +6421,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 168.91 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6485,7 +6485,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D22")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -6503,7 +6503,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9a19009-e5ee-441c-8abf-ce643778c8fe")
-		(property "Reference" "SW28"
+		(property "Reference" "SW15"
 			(at 119.38 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6523,7 +6523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6571,7 +6571,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW28")
+					(reference "SW15")
 					(unit 1)
 				)
 			)
@@ -6589,7 +6589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1e8da7a-a085-424b-9b30-19c353081fca")
-		(property "Reference" "SW35"
+		(property "Reference" "SW22"
 			(at 177.8 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6609,7 +6609,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 177.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6657,7 +6657,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW35")
+					(reference "SW22")
 					(unit 1)
 				)
 			)
@@ -6675,7 +6675,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e864dd82-60f4-49b1-8f2e-754dd0bb55bc")
-		(property "Reference" "D53"
+		(property "Reference" "D31"
 			(at 66.04 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6695,7 +6695,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 66.04 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6759,7 +6759,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D53")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -6777,7 +6777,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8f9b54f-a4be-4356-9cda-60fc2bb05819")
-		(property "Reference" "D14"
+		(property "Reference" "D26"
 			(at 223.52 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +6797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_5KPW_P12.70mm_Horizontal"
+		(property "Footprint" "Snidi:D_T-1_P12.70mm_Horizontal_SmallerHoles"
 			(at 223.52 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6861,7 +6861,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "D14")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -6879,7 +6879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee7f2f7d-06fe-4428-aad2-5315cd388144")
-		(property "Reference" "SW4"
+		(property "Reference" "SW10"
 			(at 177.8 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6899,7 +6899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 177.8 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6947,7 +6947,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW4")
+					(reference "SW10")
 					(unit 1)
 				)
 			)
@@ -6965,7 +6965,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa56e7e0-7a1b-4c67-a379-f761acc1675a")
-		(property "Reference" "SW30"
+		(property "Reference" "SW20"
 			(at 80.01 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6985,7 +6985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 80.01 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7033,7 +7033,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW30")
+					(reference "SW20")
 					(unit 1)
 				)
 			)
@@ -7051,7 +7051,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff5a84bc-4ac8-4bbf-aa76-02bc7ef2ed2d")
-		(property "Reference" "SW34"
+		(property "Reference" "SW23"
 			(at 119.38 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +7071,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Snidi:SW_PUSH-12mm-4AlternatedUniquePins"
 			(at 119.38 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7119,7 +7119,7 @@
 		(instances
 			(project "PCB"
 				(path "/9ceb1ad5-e751-42cb-9850-b98e089dda4c/55db518a-d973-4305-998e-5494154bc41d"
-					(reference "SW34")
+					(reference "SW23")
 					(unit 1)
 				)
 			)
