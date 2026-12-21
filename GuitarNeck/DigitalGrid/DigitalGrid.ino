@@ -14,18 +14,20 @@ byte fifthReading;
 byte sixthReading;
 byte seventhReading;
 byte eighthReading;
-// Memorize last buttons status (pressure, release or bounce)
-byte lastEButtonState = LOW;
-byte lastAButtonState = LOW;
-byte lastDButtonState = LOW;
-byte lastGButtonState = LOW;
-byte lastBButtonState = LOW;
-byte lasteButtonState = LOW;
-byte lastFifthButtonState = LOW;
-byte lastSixthButtonState = LOW;
-byte lastSeventhButtonState = LOW;
-byte lastEighthButtonState = LOW;
+// Set to HIGH by default since we're using internal pull-up resistors (with no button pressed at launch)
+byte lastEReading = HIGH;
+byte lastAReading = HIGH;
+byte lastDReading = HIGH;
+byte lastGReading = HIGH;
+byte lastBReading = HIGH;
+byte lasteReading = HIGH;
+byte lastFifthReading = HIGH;
+byte lastSixthReading = HIGH;
+byte lastSeventhReading = HIGH;
+byte lastEighthReading = HIGH;
 // Memorize definitive buttons pressures or releases
+// LOW = released
+// HIGH = pressed
 byte EButtonState = LOW;
 byte AButtonState = LOW;
 byte DButtonState = LOW;
@@ -61,17 +63,17 @@ void setup() {
   // Strings (from lower to higher)
   // (Leave pin 0 and 1 reserved for UART functions (such as program download)
   // (they don't even properly work for standard digital reading)..)
-  pinMode(2, INPUT);
-  pinMode(3, INPUT);
-  pinMode(4, INPUT);
-  pinMode(5, INPUT);
-  pinMode(6, INPUT);
-  pinMode(7, INPUT);
+  pinMode(2, INPUT_PULLUP);
+  pinMode(3, INPUT_PULLUP);
+  pinMode(4, INPUT_PULLUP);
+  pinMode(5, INPUT_PULLUP);
+  pinMode(6, INPUT_PULLUP);
+  pinMode(7, INPUT_PULLUP);
   // Frets (from lower to higher)
-  pinMode(8, INPUT);
-  pinMode(9, INPUT);
-  pinMode(10, INPUT);
-  pinMode(11, INPUT);
+  pinMode(8, INPUT_PULLUP);
+  pinMode(9, INPUT_PULLUP);
+  pinMode(10, INPUT_PULLUP);
+  pinMode(11, INPUT_PULLUP);
   // Buzzer
   pinMode(12, OUTPUT);
   Serial.println("Ready to play!");
@@ -88,95 +90,95 @@ void loop() {
   EReading = digitalRead(2);
   // No need to wait debounce lapse to start making noise
   // (we aren't affecting dangerous actuators pushing these buttons..)
-  if (EReading == HIGH) 
+  if (EReading == LOW) 
     EButtonState = HIGH;
   // But we must wait debounce lapse to say if button is definitely pressed or released..
-  if (EReading != lastEButtonState) 
+  if (EReading != lastEReading) 
     lastEBounceTime = lastTime; // Button pressure, release or debounce!
   if (lastTime - lastEBounceTime > debounceDelay) // Button definitely pressed or released!
-  	EButtonState = EReading;
-  lastEButtonState = EReading;
+  	EButtonState = !EReading;
+  lastEReading = EReading;
   // A string
   AReading = digitalRead(3);
-  if (AReading == HIGH) 
+  if (AReading == LOW) 
     AButtonState = HIGH;
-  if (AReading != lastAButtonState) 
+  if (AReading != lastAReading) 
     lastABounceTime = lastTime;
   if (lastTime - lastABounceTime > debounceDelay)
-  	AButtonState = AReading;
-  lastAButtonState = AReading;
+  	AButtonState = !AReading;
+  lastAReading = AReading;
   // D string
   DReading = digitalRead(4);
-  if (DReading == HIGH) 
+  if (DReading == LOW) 
     DButtonState = HIGH;
-  if (DReading != lastDButtonState) 
+  if (DReading != lastDReading) 
     lastDBounceTime = lastTime;
   if (lastTime - lastDBounceTime > debounceDelay)
-  	DButtonState = DReading;
-  lastDButtonState = DReading;
+  	DButtonState = !DReading;
+  lastDReading = DReading;
   // G string
   GReading = digitalRead(5);
-  if (GReading == HIGH) 
+  if (GReading == LOW) 
     GButtonState = HIGH;
-  if (GReading != lastGButtonState) 
+  if (GReading != lastGReading) 
     lastGBounceTime = lastTime;
   if (lastTime - lastGBounceTime > debounceDelay)
-  	GButtonState = GReading;
-  lastGButtonState = GReading;
+  	GButtonState = !GReading;
+  lastGReading = GReading;
   // B string
   BReading = digitalRead(6);
-  if (BReading == HIGH) 
+  if (BReading == LOW) 
     BButtonState = HIGH;
-  if (BReading != lastBButtonState) 
+  if (BReading != lastBReading) 
     lastBBounceTime = lastTime;
   if (lastTime - lastBBounceTime > debounceDelay)
-  	BButtonState = BReading;
-  lastBButtonState = BReading;
+  	BButtonState = !BReading;
+  lastBReading = BReading;
   // e string
   eReading = digitalRead(7);
-  if (eReading == HIGH) 
+  if (eReading == LOW) 
     eButtonState = HIGH;
-  if (eReading != lasteButtonState) 
+  if (eReading != lasteReading) 
     lasteBounceTime = lastTime;
   if (lastTime - lasteBounceTime > debounceDelay)
-  	eButtonState = eReading;
-  lasteButtonState = eReading;
+  	eButtonState = !eReading;
+  lasteReading = eReading;
   // Fifth fret
   fifthReading = digitalRead(8);
-  if (fifthReading == HIGH) 
+  if (fifthReading == LOW) 
     fifthButtonState = HIGH;
-  if (fifthReading != lastFifthButtonState) 
+  if (fifthReading != lastFifthReading) 
     lastFifthBounceTime = lastTime;
   if (lastTime - lastFifthBounceTime > debounceDelay)
-  	fifthButtonState = fifthReading;
-  lastFifthButtonState = fifthReading;
+  	fifthButtonState = !fifthReading;
+  lastFifthReading = fifthReading;
   // Sixth fret
   sixthReading = digitalRead(9);
-  if (sixthReading == HIGH) 
+  if (sixthReading == LOW) 
     sixthButtonState = HIGH;
-  if (sixthReading != lastSixthButtonState) 
+  if (sixthReading != lastSixthReading) 
     lastSixthBounceTime = lastTime;
   if (lastTime - lastSixthBounceTime > debounceDelay)
-  	sixthButtonState = sixthReading;
-  lastSixthButtonState = sixthReading;
+  	sixthButtonState = !sixthReading;
+  lastSixthReading = sixthReading;
   // Seventh fret
   seventhReading = digitalRead(10);
-  if (seventhReading == HIGH) 
+  if (seventhReading == LOW) 
     seventhButtonState = HIGH;
-  if (seventhReading != lastSeventhButtonState) 
+  if (seventhReading != lastSeventhReading) 
     lastSeventhBounceTime = lastTime;
   if (lastTime - lastSeventhBounceTime > debounceDelay)
-  	seventhButtonState = seventhReading;
-  lastSeventhButtonState = seventhReading;
+  	seventhButtonState = !seventhReading;
+  lastSeventhReading = seventhReading;
   // Eighth fret
   eighthReading = digitalRead(11);
-  if (eighthReading == HIGH) 
+  if (eighthReading == LOW) 
     eighthButtonState = HIGH;
-  if (eighthReading != lastEighthButtonState) 
+  if (eighthReading != lastEighthReading) 
     lastEighthBounceTime = lastTime;
   if (lastTime - lastEighthBounceTime > debounceDelay)
-  	eighthButtonState = eighthReading;
-  lastEighthButtonState = eighthReading;
+  	eighthButtonState = !eighthReading;
+  lastEighthReading = eighthReading;
   
   // Checking each string and fret from lower to higher let us update
   // the highest key pressed when multiple keys are simultaneously pressed
